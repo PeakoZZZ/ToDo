@@ -1,0 +1,20 @@
+# env files
+.env
+*.env
+.env.*
+.env.local
+
+# python stuff
+.venv/
+__pycache__/
+*.pyc
+
+# sqlite db (if using it)
+*.db
+
+# flask instance folder (if you create one)
+instance/
+
+# OS junk
+.DS_Store
+Thumbs.db
